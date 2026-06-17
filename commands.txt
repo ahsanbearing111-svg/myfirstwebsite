@@ -1,0 +1,40 @@
+HOW TO OPEN YOUR WEBSITE ON LOCALHOST
+======================================
+
+Follow these 3 easy steps:
+
+
+STEP 1: Open Terminal
+---------------------
+- Press Windows Key + R
+- Type "cmd" and press Enter
+
+
+STEP 2: Go to your website folder
+----------------------------------
+Copy and paste this command, then press Enter:
+
+cd "C:\Users\FASTECH LAPTOP\Downloads\website"
+
+
+STEP 3: Start the server
+-------------------------
+Copy and paste this command, then press Enter:
+
+npx.cmd -y http-server -p 8000
+
+
+STEP 4: Open your website
+--------------------------
+Open your browser (Chrome, Edge, etc.)
+Copy and paste this link in the address bar:
+
+http://127.0.0.1:8000
+
+
+HOW TO STOP THE SERVER
+-----------------------
+Go back to the terminal and press:  CTRL + C
+
+
+DONE! Your website is now running locally.
